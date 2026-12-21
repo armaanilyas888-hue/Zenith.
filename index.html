@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zenith"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEJElEQVR4nO3dzW0UURBF4TYiAcKAMEBiDymwRsSCWJMCASCRhgmDFFiMZFm270z3+6m69fp8S0Ce9qszNS1mwHef3t9vwEteZV8AfBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAPS6+wLOJ2f7749/8Uv99/jr+SmO/4LhjAvZvGYWyK8rAS5WcbOPxOJzTFdw8hNVgibAxJxzNX2SmHy+kIcE/XM2KEP4oBEHLP0P/XTlwdxQCIOSMQBiTggEQck4oBEHLP0vz+S/g4LcUAijol6nvrpa2MjjtnaZuxQxkYcuIIP+wTZ+UaJyc64YHME2TN1qzI2Pn0e6c2P39u2/fv68flvuWVxQRzRLok89eFv+IXcxstKkF9/3mZfwmHEAYk4ItxcG557hTim8xz8HsThwrAh4pjLcOT7EYcRt5KIYyK3YR9FHF6seiKOWazG3IY47PhURRxT+Ay4B3FAIo7x+teGyeIhjsFM5joEcZhyiIw4RnKY6EDE4Ss9NeIYJn2WwxGHtdzgiGOM9dbGtmQcS84pxWpxXMoI7mPqwyW2vlQcj8+R/dFvqTieiOkj4FGyQl8njhdPcPaxrr2fFonjypDWmF/Kd7FCHFn/ZGiN7K5YIY49Fhhk/LdQPo79Rzb2cBeo7abacRydUPWJBl9/4TjaTmrI+VaPbKeqcfSM5ySj7Vc1jk5124p89JJx8NIQo14cA4fa8KUckgq7hmJxDD+XQ1/QoYxIleLgLzofxFxzpTjm2XPWFRvqVCYO3l99IuCCa8SR/smMcukMUSCOyMGcMwKlQBzBnvdhW8zsC3OPI2UwtjUEs44jcUgPD20eytTL840jfSrpF5DO9Cc1MZhDPs/5iRy+mwPpHONgbRw16cTs4qAMH15xUEazGUdnFAdluDGKA25c4mBt9Bt+hhZxUIan/DgoY6Cxh5kfB2wlx8HaGG7gkWbGQRnm0uKgjHlGnW1OHJRRAjekkBLiYG0EGHLI0XFQRiGhcVBGpP7TjouDMsrhhnRlnU/IoDhYGxVFxEEZiXoOf3oclFEX9xzra35+zo2DtVHaxDgoo7pZcVCGlbZxTImDMtbADelZNDxjx8fB2ljG4Dgow9nR6YyMgzIWMywOyijh0Ji4IYU0Jg7WxpIGxEEZteyfV28clLEw7jnOaOdTuisO1sba2uOgjNL2jK8xDso4g5Y4KGMNN+fIDSmkw3GwNlZyfZrH4qCMUzH9qQlwwD0HJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHpP/LRxtwY++ajgAAAABJRU5ErkJggg=="><title>Zenith: Armaan’s study HQ</title>
+<meta name="claude:search" content="A study dashboard for A-level Maths, Further Maths, Physics, Economics and TMUA preparation. Tick off topics, log paper scores, plan a calendar by typing, and ask an AI tutor. A mountain shows overall progress.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0fa;--card:#fff;--ink:#181c3a;--mute:#616787;--line:#dcdff0;--acc:#5142d6;--sun:#ee6c45;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12142b;--card:#1c1f3d;--ink:#eef0ff;--mute:#a3a8cc;--line:#30345c;--acc:#9d90ff;--sun:#ff936d}}
+:root[data-theme=dark]{--bg:#12142b;--card:#1c1f3d;--ink:#eef0ff;--mute:#a3a8cc;--line:#30345c;--acc:#9d90ff;--sun:#ff936d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'DM Sans',sans-serif}
+main{max-width:860px;margin:auto;padding:16px}h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:.3em 0}h1{font-size:clamp(2rem,8vw,3.6rem)}
+.hero{background:linear-gradient(#231d63,#6a4bc4 65%,#f59a72);color:#fff;border-radius:24px;padding:22px 20px 0;overflow:hidden}.hero svg{display:block;width:calc(100% + 40px);margin:0 -20px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0;position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);z-index:2}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;max-width:100%}
+button{cursor:pointer;white-space:nowrap}.go,nav .on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.card{background:var(--card);border-radius:16px;padding:16px;margin:10px 0}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>input{flex:1;min-width:140px}
+.mute{color:var(--mute);font-size:.9rem}.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--sun)}
+.t{display:flex;gap:6px;margin:4px 0}.t button{white-space:normal;text-align:left;flex:1}.t .s1{border-color:var(--sun);border-width:2px}.t .s2{background:var(--acc);color:var(--bg)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}.cal button{padding:6px 0;min-height:44px}.cal .has{border-bottom:4px solid var(--sun)}.cal .sel{outline:2px solid var(--acc)}
+.msg{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}summary{cursor:pointer;font-weight:600;margin:6px 0}
+</style></head><body><main>
+<header class="hero"><h1>Welcome, Armaan, to Zenith</h1><div id="stat"></div>
+<svg viewBox="0 0 400 110" aria-hidden="true"><path d="M0 110L70 70 110 85 200 40 250 62 330 12 400 60V110Z" fill="#231d63"/><polyline points="0,110 70,70 110,85 200,40 250,62 330,12" fill="none" stroke="#ffd9a8" stroke-width="2" stroke-dasharray="4 4" id="path"/><circle id="dot" r="7" fill="#fff"/></svg></header>
+<nav id="nav"></nav><p id="note" class="mute"></p><div id="view"></div></main>
+<script>
+const open=new Set();let mail=null,mailNote='';
+function collect(v,out){if(typeof v=='string'){try{collect(JSON.parse(v),out)}catch(e){v.split('\n').forEach(l=>{if(l.startsWith('{'))try{collect(JSON.parse(l),out)}catch(x){}})}}else if(v&&typeof v=='object'){if(v.subject&&v.receivedDateTime)out.set(v.id||v.uri,v);else Object.values(v).forEach(x=>collect(x,out))}}
+async function syncMail(){const mcp=window.claude&&await claude.use('mcp');if(!mcp){mailNote='Email sync isn’t available in this view.';return}const out=new Map(),after=iso(new Date(Date.now()-180*864e5));let failed='';
+for(const query of ['TMUA','UCAS','maths','economics','exam','university']){try{const r=await mcp.callTool('Microsoft 365','outlook_email_search',{query,afterDateTime:after,limit:10});collect(r.payload??r.content,out)}catch(e){failed=e.code||'error';if(failed!='tool_error')break}}
+mail=[...out.values()].sort((a,b)=>b.receivedDateTime.localeCompare(a.receivedDateTime));
+mailNote=!failed?'Synced '+new Date().toLocaleTimeString('en-GB'):failed=='needs_reauth'||failed=='server_not_connected'?'Connect Microsoft 365 in your Claude settings, then sync again.':failed=='not_granted'||failed=='approval_required'?'Allow email access to sync.':'Some searches failed. Try syncing again.'}
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const S={Maths:`Pure: proof=deduction,exhaustion,counter-example,contradiction
+Pure: algebra and functions=indices and surds,quadratics,simultaneous equations,inequalities,polynomials and factor theorem,graphs and transformations,composite and inverse functions,modulus,partial fractions
+Pure: coordinate geometry=straight lines,circles,parametric equations
+Pure: sequences and series=binomial expansion,arithmetic series,geometric series,sigma notation,recurrence relations
+Pure: trigonometry=radians and arcs,sine and cosine rules,graphs,small angle approximations,reciprocal and inverse functions,identities,compound and double angles,R form,equations
+Pure: exponentials and logs=e and ln,log laws,exponential equations,modelling,log graphs
+Pure: differentiation=first principles,standard functions,chain rule,product and quotient rules,implicit,parametric,stationary points and inflection,rates of change
+Pure: integration=standard integrals,areas,substitution,by parts,partial fractions,trapezium rule,differential equations
+Pure: numerical methods=change of sign,iteration,Newton-Raphson
+Pure: vectors=2D and 3D vectors,magnitude and direction,position vectors
+Statistics=large data set,sampling,data presentation,averages and spread,correlation and regression,probability,conditional probability,binomial distribution,normal distribution,hypothesis test: proportion,hypothesis test: mean,hypothesis test: correlation
+Mechanics=units and modelling,constant acceleration,variable acceleration,projectiles,Newton’s laws,connected particles,friction,resolving forces,moments`,
+'Further Maths':`Core Pure: complex numbers=arithmetic,conjugate roots,Argand diagrams,modulus-argument form,loci,exponential form,de Moivre,roots of unity
+Core Pure: matrices=operations,transformations,invariance,determinants and inverses,systems of equations
+Core Pure: algebra and series=roots of polynomials,summation formulae,method of differences,Maclaurin series,proof by induction
+Core Pure: calculus=volumes of revolution,improper integrals,mean value,partial fractions,inverse trig integrals
+Core Pure: vectors=line equations,plane equations,scalar product,intersections,distances
+Core Pure: polar and hyperbolic=polar curves,polar areas,hyperbolic graphs,inverse hyperbolics,hyperbolic calculus
+Core Pure: differential equations=integrating factor,second order homogeneous,particular integrals,simple harmonic motion,damping,coupled systems
+Further Pure 1=t-formulae,Taylor series,limits and Leibniz,series solutions,reducible differential equations,conics,inequalities,vector product,numerical methods
+Further Pure 2=groups,recurrence relations,matrix diagonalisation,number theory,complex transformations,reduction formulae
+Further Stats 1=discrete random variables,Poisson,geometric and negative binomial,hypothesis tests,central limit theorem,chi-squared,probability generating functions,quality of tests
+Further Stats 2=linear regression,correlation,continuous distributions,combinations of variables,estimators,confidence intervals,t distribution and F tests
+Further Mechanics 1=momentum and impulse,work energy and power,elastic strings and springs,elastic collisions in 1D,elastic collisions in 2D
+Further Mechanics 2=circular motion,centres of mass,further kinematics,further dynamics
+Decision 1=algorithms,graphs and networks,minimum spanning trees,shortest path,route inspection,travelling salesman,linear programming,simplex,critical path analysis
+Decision 2=transportation,allocation,network flows,dynamic programming,game theory,recurrence relations,decision analysis`,
+Physics:`3.1 Measurements=SI units and prefixes,random and systematic errors,combining uncertainties,estimation
+3.2 Particles and radiation=atomic structure and isotopes,strong nuclear force,alpha and beta decay,antiparticles and photons,four interactions,hadrons and leptons,quarks,conservation laws,photoelectric effect,excitation and ionisation,energy levels and spectra,wave-particle duality
+3.3 Waves=progressive waves,longitudinal and transverse,polarisation,superposition,stationary waves,two-source interference,single slit diffraction,diffraction gratings,refraction,total internal reflection and optical fibres
+3.4 Mechanics=scalars and vectors,moments and couples,motion graphs,SUVAT,projectiles and drag,Newton’s laws,momentum and impulse,work energy and power,conservation of energy
+3.4 Materials=density,Hooke’s law,elastic strain energy,stress and strain,Young modulus
+3.5 Electricity=current and pd,I-V characteristics,resistance,resistivity,superconductivity,series and parallel circuits,power,potential dividers,emf and internal resistance
+3.6 Further mechanics=circular motion,SHM equations,SHM energy,pendulums and springs,damping,forced vibrations and resonance
+3.6 Thermal physics=internal energy,specific heat capacity,latent heat,gas laws,ideal gas equation,kinetic theory,absolute zero
+3.7 Gravitational fields=Newton’s law of gravitation,field strength,potential,orbits and satellites
+3.7 Electric fields=Coulomb’s law,field strength,potential
+3.7 Capacitance=capacitors,dielectrics,energy stored,charging and discharging
+3.7 Magnetic fields=flux density,moving charges and cyclotron,flux and flux linkage,Faraday and Lenz,alternating current,transformers
+3.8 Nuclear physics=Rutherford scattering,alpha beta and gamma,half-life and decay,nuclear instability,nuclear radius,mass and energy,fission and fusion,reactors and safety
+Options=astrophysics,medical physics,engineering physics,turning points,electronics
+Required practicals=1 stationary waves,2 interference,3 g by free fall,4 Young modulus,5 resistivity,6 emf and internal resistance,7 SHM,8 gas laws,9 capacitors,10 force on a wire,11 search coil,12 inverse square law`,
+Economics:`1.1 Nature of economics=social science,positive and normative,scarcity,production possibility frontiers,specialisation and division of labour,free market mixed and command economies
+1.2 How markets work=rational decision making,demand,price income and cross elasticity,supply,elasticity of supply,price determination,price mechanism,consumer and producer surplus,indirect taxes and subsidies,behaviour of consumers
+1.3 Market failure=types of market failure,externalities,public goods,information gaps
+1.4 Government intervention=taxes and subsidies,maximum and minimum prices,tradable permits and regulation,government failure
+2.1 Economic performance=economic growth,inflation,employment and unemployment,balance of payments
+2.2 Aggregate demand=components of AD,consumption,investment,government expenditure,net trade
+2.3 Aggregate supply=short-run AS,long-run AS
+2.4 National income=circular flow,injections and withdrawals,equilibrium output,multiplier
+2.5 Economic growth=causes of growth,output gaps,trade cycle,impact of growth
+2.6 Macro objectives and policies=objectives,demand-side policies,supply-side policies,conflicts and trade-offs
+3.1 Business growth=sizes and types of firms,organic growth,mergers and takeovers,demergers
+3.2 Business objectives=profit revenue and sales maximisation,satisficing
+3.3 Revenue costs and profit=revenue,costs,economies and diseconomies of scale,normal and supernormal profit
+3.4 Market structures=efficiency,perfect competition,monopolistic competition,oligopoly and game theory,monopoly,price discrimination,monopsony,contestability
+3.5 Labour market=demand for labour,supply of labour,wage determination
+3.6 Intervention in markets=competition policy,protecting suppliers and employees,limits to intervention
+4.1 International economics=globalisation,specialisation and trade,pattern of trade,terms of trade,trading blocs and WTO,protectionism,balance of payments,exchange rates,international competitiveness
+4.2 Poverty and inequality=absolute and relative poverty,income and wealth inequality
+4.3 Developing economies=measures of development,factors affecting development,strategies for development
+4.4 Financial sector=role of financial markets,market failure in finance,central banks
+4.5 State in the macroeconomy=public expenditure,taxation,public sector finances,macro policies in a global context`,
+TMUA:'Algebra and functions|Sequences and series|Coordinate geometry|Trigonometry|Exponentials and logs|Differentiation|Integration|Graphs of functions|GCSE number, ratio and geometry|GCSE probability and statistics|Logic: if, only if, converse|Necessary and sufficient|Quantifiers and negation|Types of proof|Spotting errors in proofs'};
+let D={ticks:{},extra:{},gone:{},events:[],scores:[],chat:[]},tab='Home',sub='Maths',day=iso(new Date()),month=day.slice(0,7),db,ref,sample,ready=false,q,timer,end=0;
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,0)+'-'+String(d.getDate()).padStart(2,0)}
+const base=s=>s=='TMUA'?S[s].split('|'):S[s].split('\n').flatMap(l=>{const [g,r]=l.split('=');return r.split(',').map(t=>g+' › '+t)});
+const topics=s=>base(s).concat(D.extra[s]||[]).filter(t=>!(D.gone[s]||[]).includes(t));
+const pct=s=>{const l=topics(s);return Math.round(100*l.reduce((a,t)=>a+(D.ticks[s+':'+t]||0),0)/(2*l.length||1))};
+let chain=Promise.resolve();
+function save(){const c=JSON.parse(JSON.stringify(D));try{localStorage.zenith=JSON.stringify(c)}catch(e){}if(ref&&ready)chain=chain.then(()=>ref.set(c)).catch(()=>$('#note').textContent='Couldn’t save that change. Try again.')}
+const bars=()=>Object.keys(S).map(s=>`<div class="card"><b>${s}</b> <span class="mute">${pct(s)}%</span><div class="bar"><i style="width:${pct(s)}%"></i></div></div>`).join('');
+const evs=list=>list.map(e=>`<div class="t"><button>${esc(e.date)} ${esc(e.time||'')}<br><b>${esc(e.title)}</b></button><button data-del="${esc(e.id)}" aria-label="Delete">✕</button></div>`).join('')||'<p class="mute">Nothing here yet.</p>';
+const pick=()=>`<div class="row">${Object.keys(S).map(s=>`<button data-sub="${s}" class="${s==sub?'go':''}">${s}</button>`).join('')}</div>`;
+const list=s=>`<p class="mute">Tap a topic: outline means learning, filled means done.</p><div class="bar"><i style="width:${pct(s)}%"></i></div>${groups(s)}<p><button data-restore="${s}">Restore removed topics</button></p><div class="row"><input id="new" placeholder="Add a topic"><button data-add="${s}">Add</button></div>`;
+const row=(s,t)=>`<div class="t"><button class="s${D.ticks[s+':'+t]||0}" data-tick="${esc(t)}" data-s="${s}">${D.ticks[s+':'+t]==2?'✓ ':''}${esc(t.split(' › ').pop())}</button><button data-gone="${esc(t)}" data-s="${s}" aria-label="Remove">✕</button></div>`;
+const groups=s=>{if(s=='TMUA')return topics(s).map(t=>row(s,t)).join('');const G={};topics(s).forEach(t=>(G[t.includes(' › ')?t.split(' › ')[0]:'Added by you']??=[]).push(t));return Object.entries(G).map(([g,l])=>`<details data-g="${esc(s+g)}" ${open.has(s+g)?'open':''}><summary>${esc(g)} (${l.filter(t=>D.ticks[s+':'+t]==2).length}/${l.length})</summary>${l.map(t=>row(s,t)).join('')}<button data-hide="${esc(g)}" data-s="${s}">I don’t take this unit</button></details>`).join('')};
+document.addEventListener('toggle',e=>{const g=e.target.dataset?.g;if(g)e.target.open?open.add(g):open.delete(g)},true);
+const log=s=>`<div class="card"><h3>Paper scores</h3><div class="row"><input id="pn" placeholder="Paper name"><input id="ps" type="number" min="0" max="100" placeholder="Score %"><button data-score="${s}">Log</button></div>${D.scores.filter(x=>x.s==s).map(x=>`<p>${esc(x.n)}: <b>${esc(x.v)}%</b></p>`).join('')}</div>`;
+const V={
+Home:()=>`<div class="card"><h3>Coming up</h3>${evs(D.events.filter(e=>e.date>=iso(new Date())).slice(0,5))}</div>${bars()}`,
+Subjects:()=>{if(sub=='TMUA')sub='Maths';return pick()+`<div class="card"><h2>${sub}</h2>${list(sub)}</div>`+log(sub)},
+TMUA:()=>`<div class="card"><h2>TMUA prep</h2><p>Two papers, 75 minutes and 20 multiple-choice questions each, no calculator. Paper 1 applies maths; Paper 2 tests reasoning.</p><p class="mute">January 2027 sitting: TMUA on 8 January.</p><div class="row"><button class="go" data-timer>Start 75-minute timer</button><b id="clock"></b></div></div><div class="card"><h3>Practice question</h3><div class="row"><button data-q="1">Paper 1 style</button><button data-q="2">Paper 2 style</button></div><div class="msg" id="qa">${q?esc(q.question):''}</div>${q?`<details><summary>Show answer</summary><div class="msg">${esc(q.answer)}</div></details>`:''}</div><div class="card"><h3>Method that works</h3><p>Do one timed paper a week, redo every wrong question two days later, and write down why each wrong option was tempting.</p></div><div class="card">${list('TMUA')}</div>${log('TMUA')}`,
+Calendar:()=>{const [y,m]=month.split('-').map(Number),f=(new Date(y,m-1,1).getDay()+6)%7,n=new Date(y,m,0).getDate();let c='MTWTFSS'.split('').map(d=>`<b>${d}</b>`).join('')+'<i></i>'.repeat(f);for(let i=1;i<=n;i++){const d=month+'-'+String(i).padStart(2,0);c+=`<button data-day="${d}" class="${D.events.some(e=>e.date==d)?'has ':''}${d==day?'sel':''}">${i}</button>`}
+return `<div class="card"><h2>Plan by typing</h2><div class="row"><input id="ev" placeholder="Physics revision every Tuesday 5pm for 4 weeks"><button class="go" data-plan>Add to calendar</button></div><p class="mute" id="es">Without AI, your text is added to the selected day.</p></div><div class="card"><div class="row"><button data-m="-1">‹</button><h3>${new Date(y,m-1).toLocaleString('en-GB',{month:'long',year:'numeric'})}</h3><button data-m="1">›</button></div><div class="cal">${c}</div>${evs(D.events.filter(e=>e.date==day))}</div>`},
+Inbox:()=>`<div class="card"><h2>Study emails</h2><button class="go" data-mail>Sync Outlook</button><p class="mute">${esc(mailNote||'Shows emails from the last 6 months that mention TMUA, UCAS, maths, economics, exams or university.')}</p>${(mail||[]).map(m=>`<div class="msg"><b>${esc(m.subject)}</b><br><span class="mute">${esc(m.senderName||m.sender||'')}, ${esc(m.receivedDateTime.slice(0,10))}</span>${String(m.webLink||'').startsWith('https://')?`<br><a style="color:var(--acc)" target="_blank" rel="noopener" href="${esc(m.webLink)}">Open email</a>`:''}</div>`).join('')||(mail?'<p>No matching emails found.</p>':'')}</div>`,
+News:()=>`<div class="card"><h2>Maths and economics news</h2><button class="go" data-news>Find the latest</button><p class="mute">${D.news?'Last checked '+esc(D.news.on):'Competitions, deadlines, lectures and big economics stories.'}</p><div class="msg" id="nw">${esc(D.news?.text||'')}</div>${(D.news?.sources||[]).filter(x=>x.url.startsWith('https://')).map(x=>`<p><a style="color:var(--acc)" target="_blank" rel="noopener" href="${esc(x.url)}">${esc(x.title||x.url)}</a></p>`).join('')}</div>`,
+Tutor:()=>`<div class="card"><h2>Axiom, your tutor</h2>${D.chat.map(c=>`<div class="msg"><b>${c.role=='user'?'You':'Axiom'}:</b> ${esc(c.content)}</div>`).join('')||'<p class="mute">Ask for an explanation, a quiz or a revision plan.</p>'}<div class="msg" id="live"></div><div class="row"><input id="ask" placeholder="Explain proof by induction"><button class="go" data-ask>Ask</button></div></div>`};
+function draw(){const all=Math.round(Object.keys(S).reduce((a,s)=>a+pct(s),0)/5);
+$('#stat').textContent=`You’re ${all}% of the way to the summit.`;
+const p=$('#path'),pt=p.getPointAtLength(p.getTotalLength()*all/100);$('#dot').setAttribute('cx',pt.x);$('#dot').setAttribute('cy',pt.y);
+$('#nav').innerHTML=Object.keys(V).filter(t=>window.claude||!['Inbox','News','Tutor'].includes(t)).map(t=>`<button data-tab="${t}" class="${t==tab?'on':''}">${t}</button>`).join('');$('#view').innerHTML=V[tab]()}
+const addEv=(date,title,time)=>{D.events.push({id:Math.random().toString(36).slice(2),date,title,time:time||''});D.events.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))};
+let busy=false;
+document.onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(!ready)return;
+if(d.tab)tab=d.tab;else if(d.sub)sub=d.sub;else if(d.day)day=d.day;
+else if(d.tick){const k=d.s+':'+d.tick;D.ticks[k]=((D.ticks[k]||0)+1)%3;save()}
+else if('mail'in d){if(busy)return;busy=true;b.textContent='Syncing…';try{await syncMail()}catch(x){mailNote='Couldn’t sync. Try again.'}busy=false}
+else if(d.hide){const s=d.s;(D.gone[s]??=[]).push(...topics(s).filter(t=>d.hide=='Added by you'?!t.includes(' › '):t.startsWith(d.hide+' › ')));save()}
+else if(d.restore){D.gone[d.restore]=[];save()}
+else if('news'in d){const n=$('#nw');if(!sample||!(await sample.limits()).webSearch){n.textContent='Web search isn’t available in this view.';return}if(busy)return;busy=true;n.textContent='Searching…';try{const r=await sample(`Today is ${new Date().toDateString()}. Search the web for news useful to a UK A-level student of Maths, Further Maths and Economics: competitions open or opening soon (essay prizes, maths challenges), summer schools, public lectures, and major economics news. Give up to 8 short items with deadlines and eligibility. Only include items you found, skip closed ones. Plain text, no markdown.`,{webSearch:true,cache:false});D.news={on:new Date().toDateString(),text:r.text,sources:r.sources||[]};save()}catch(x){busy=false;n.textContent='Couldn’t get the news. Try again.';return}busy=false}
+else if(d.gone){(D.gone[d.s]??=[]).push(d.gone);save()}
+else if('add'in d){const v=$('#new').value.trim();if(!v)return;(D.extra[d.add]??=[]).push(v);D.gone[d.add]=(D.gone[d.add]||[]).filter(x=>x!=v);save()}
+else if(d.score){const n=$('#pn').value.trim(),v=$('#ps').value;if(!n||!v)return;D.scores.unshift({s:d.score,n,v});save()}
+else if(d.del){D.events=D.events.filter(x=>x.id!=d.del);save()}
+else if(d.m){const [y,m]=month.split('-').map(Number);month=iso(new Date(y,m-1+ +d.m,1)).slice(0,7)}
+else if('timer'in d){end=Date.now()+45e5;clearInterval(timer);timer=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000)),c=$('#clock');if(c)c.textContent=s?Math.floor(s/60)+':'+String(s%60).padStart(2,0):'Time’s up';if(!s)clearInterval(timer)},500);return}
+else if('plan'in d){const v=$('#ev').value.trim();if(!v||busy)return;if(!sample){addEv(day,v);save()}else{busy=true;$('#es').textContent='Adding…';try{const r=await sample.json(`Today is ${new Date().toDateString()} (${iso(new Date())}). Selected day: ${day}. Turn this into calendar events, expanding repeats (max 40). Reply only JSON {"events":[{"date":"YYYY-MM-DD","time":"HH:MM or empty","title":"..."}]}. Request: ${v}`);const g=r.events.filter(x=>/^\d{4}-\d\d-\d\d$/.test(x.date));g.forEach(x=>addEv(x.date,String(x.title),String(x.time||'')));if(g.length){day=g[0].date;month=day.slice(0,7);save()}}catch(x){busy=false;$('#es').textContent='Couldn’t add that. Try again with a date.';return}busy=false}}
+else if(d.q){const a=$('#qa');if(!sample){a.textContent='AI isn’t available in this view.';return}if(busy)return;busy=true;a.textContent='Writing a question…';try{q=await sample.json(`Write one original TMUA Paper ${d.q} style multiple-choice question (options A to F, no calculator). Solve it carefully and check exactly one option is right. Plain text maths, no LaTeX. JSON only: {"question":"with options","answer":"letter and worked solution"}`,{cache:false,modelTier:'complex'})}catch(x){a.textContent='Couldn’t write one. Try again.';busy=false;return}busy=false}
+else if('ask'in d){const v=$('#ask').value.trim();if(!v||busy)return;if(!sample){$('#live').textContent='AI isn’t available in this view.';return}busy=true;const h=D.chat.slice(-8);h.push({role:'user',content:v});$('#live').textContent='Thinking…';try{const r=await sample([{role:'user',content:'You are Axiom, tutor for Armaan: A-level Maths, Further Maths, Physics, Economics and TMUA. Be accurate, clear, concise, plain text without LaTeX.'},{role:'assistant',content:'Understood.'},...h],{cache:false,onText:({text})=>{const l=$('#live');if(l)l.textContent=text}});D.chat.push({role:'user',content:v},{role:'assistant',content:r.text});D.chat=D.chat.slice(-20);save()}catch(x){busy=false;const l=$('#live');if(l)l.textContent='No answer this time. Try again.';return}busy=false}
+else return;draw()};
+document.onkeydown=e=>{if(e.key=='Enter'&&e.target.tagName=='INPUT')e.target.parentNode.querySelector('button')?.click()};
+(async()=>{draw();$('#note').textContent='Loading your progress…';
+try{Object.assign(D,JSON.parse(localStorage.zenith||'{}'))}catch(e){}
+if(window.claude){try{sample=await claude.use('sample');db=await claude.use('db');const u=await claude.use('user');if(db&&u){const r=db.collection('data/users/'+await u.id()).doc('state'),s=await r.get();if(s.exists)Object.assign(D,JSON.parse(JSON.stringify(s.data())));ref=r}}catch(e){}}
+ready=true;$('#note').textContent=ref?'':'Progress is saved only in this browser for now.';draw()})();
+</script></body></html>
